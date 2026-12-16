@@ -54,6 +54,6 @@ dependencies:
     repository: "@helx-charts"
   - name: dug-lakefs-event-listeners-chart
     alias: duglakefslistener
-    version: "0.1.5"
+    version: "0.1.6"
     condition: duglakefslistener.enabled
     repository: "oci://containers.renci.org/helxplatform"
